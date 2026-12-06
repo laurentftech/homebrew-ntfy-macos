@@ -1,10 +1,10 @@
 class NtfyMacos < Formula
   desc "Native macOS CLI notifier and automation agent for ntfy"
   homepage "https://github.com/laurentftech/ntfy-macos"
-  url "https://github.com/laurentftech/ntfy-macos/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "9dd60a7c17b8e19bf7aa792bd38b252e76da2af775cee17c82e007e6ebb12762"
+  url "https://github.com/laurentftech/ntfy-macos/archive/refs/tags/v1.5.1.tar.gz"
+  sha256 "f4eff5b63b6d361aa715b313f1c098a8d9285761dea969a99c5ce1c2e5a118cc"
   license "MIT"
-  version "v1.5.0"
+  version "v1.5.1"
   head "https://github.com/laurentftech/ntfy-macos.git", branch: "main"
 
   depends_on xcode: ["15.0", :build]
